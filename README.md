@@ -1,59 +1,41 @@
 # Jun Young Hong
 
-Materials Science & Engineering PhD candidate (University of Pittsburgh) working
-on photonic sensing of electromagnetic fields -- magneto-optic fiber sensors,
-polymer-nanocomposite sensors, and NV-nanodiamond photonic integrated circuits --
-targeting silicon-photonics design and optical/electronic packaging roles.
+**Integrated Photonics | Photonic Device Engineering | Optical & RF Systems**
 
-The repos below are organized by the skill they demonstrate, not by which
-research project they came from (several repos show up more than once).
-Some are private for now (sponsor/internship provenance still being
-confirmed) -- ask if you'd like access.
+Ph.D. candidate in Materials Science and Engineering at the **University of Pittsburgh**. My work spans photonic integrated circuit (PIC) design, microfabrication, process metrology, and optical/RF characterization. I connect electromagnetic modeling with fabricated test structures and measurement controls, while distinguishing simulated predictions from experimentally validated results.
 
-## Photonic IC Design & Simulation
+## Featured engineering projects
 
-Parametric layout generation linked directly to simulation, so the same
-parameters drive both -- rather than hand-copying numbers between a
-layout tool and a separate simulator.
+### [SiN Photonic Components & Process Metrology](https://github.com/juh112/sin-photonic-components-public)
+**PIC design · fabrication · optical interfaces · metrology**
 
-- **[nv-passive-pic](https://github.com/juh112/nv-passive-pic)** -- SiN slot-waveguide NV-magnetometry PIC.
-  gdsfactory parametric component library (slot waveguide, splitter tree, ring filters) +
-  open-source MEEP/MPB mode simulation, used to resolve a real layout/simulation
-  parameter mismatch found while porting the original design.
-- **[ece2272-silicon-photonics](https://github.com/juh112/ece2272-silicon-photonics)** -- coursework
-  covering the full MODE -> FDTD -> INTERCONNECT design flow (microring add-drop filter),
-  plus new Python post-processing (Q-factor extraction, coupling-vs-gap) of the raw
-  simulation exports.
+- Parameterized SiN layouts and component studies using **gdsfactory, KLayout, and Ansys Lumerical MODE/EME**.
+- SiN pattern transfer, cladding-window processing, and **SEM, AFM, and stylus-profilometry** characterization.
+- Preliminary 532 nm fiber-to-chip alignment and facet inspection. **Guided-wave transmission has not yet been confirmed**; component simulations are not presented as end-to-end device measurements.
 
-## Optical Packaging & Fiber Coupling
+### [Silicon Nitride Interferometers](https://github.com/juh112/sin-mzi-design-public)
+**Waveguide modes · circuit simulation · fabricated test structures**
 
-Alignment-tolerance analysis and measurement automation for getting light
-into and out of a chip or fiber -- the actual packaging problem, not just
-the device physics.
+- 1550 nm SiN Mach–Zehnder interferometer studies using **COMSOL, MODE/EME, and INTERCONNECT**.
+- Fabricated test dies with patterned material-interaction windows; stylus profilometry of nine scans across four dies measured **2.00–2.05 µm** window depth (mean **2.02 µm**).
+- Optical transmission, complete chip readout, and fiber-array coupling **remain to be validated**.
 
-- **[yig-scf-probe](https://github.com/juh112/yig-scf-probe)** -- YIG single-crystal-fiber Faraday
-  probe. Gaussian-beam ball-lens coupling/tolerance analysis (lateral/angular/axial),
-  and a measurement-automation pipeline (Malus's-law fit) for the Faraday-rotation readout.
-- **[bell-labs-edwa](https://github.com/juh112/bell-labs-edwa)** *(private)* -- Er-doped waveguide
-  amplifier on LiNbO3, Nokia Bell Labs internship. Full design -> fabricate -> measure loop.
+### [Photonics Testbenches](https://github.com/juh112/photonics-testbenches-public)
+**Optical/RF experiments · instrument integration · Python analysis**
 
-## Multiphysics & Thermal/EM Modeling
+- Polarization-resolved optical measurements, substrate-reference controls, and automated acquisition.
+- NV-related optical and microwave characterization, including optical controls and RF/VNA checks.
+- Oscilloscope waveform analysis, FFT, and harmonic fitting. Experimental observations and unresolved sensor responses are reported separately.
 
-- **[bpmi-position-sensor](https://github.com/juh112/bpmi-position-sensor)** *(private)* -- COMSOL
-  magnetostatics model for a fiber-optic position sensor (sponsored project); a real
-  191,547-DOF stationary solve, not just a referenced file.
-- **[hbn-ptfe-dielectric](https://github.com/juh112/hbn-ptfe-dielectric)** -- effective-medium
-  modeling (Parallel/Series/Lewis-Nielsen) for an anisotropic hBN-PTFE composite dielectric,
-  for 5G/mmWave packaging substrates.
+## Engineering toolkit
 
-## Composite Materials / Effective-Medium Modeling
+- **Design & simulation:** gdsfactory, KLayout, Ansys Lumerical MODE/EME/FDTD/INTERCONNECT, COMSOL, Python
+- **Fabrication & metrology:** lithography, ICP-RIE, oxide wet etching, SEM, AFM, stylus profilometry, ellipsometry
+- **Testing & automation:** optical alignment, spectrometers/OSAs, optical power meters, oscilloscopes, VNA, Python instrument control
 
-The same core technique -- predicting a composite's bulk property from
-filler loading and orientation via effective-medium theory -- applied to
-two different target properties.
+## Research and experience
 
-- **[polymer-mnp-sensor](https://github.com/juh112/polymer-mnp-sensor)** -- Drude-Lorentz fit of
-  bulk Fe3O4 optical constants + Maxwell-Garnett composite prediction, for a magneto-optic
-  polymer-nanoparticle field sensor.
-- **[hbn-ptfe-dielectric](https://github.com/juh112/hbn-ptfe-dielectric)** -- same class of model,
-  applied to RF dielectric/thermal properties instead of magneto-optic response.
+- **Nokia Bell Labs — Photonic Integration Intern (2025):** photonic device testing, optical alignment, thin-film process development, and material characterization.
+- **University of Pittsburgh — Ph.D. research:** integrated photonics, optical sensing, fabrication, and experimental characterization.
+
+Some ongoing or third-party research is not published here because of confidentiality, intellectual-property, or validation considerations. The featured repositories contain public-facing engineering evidence, with experimental limitations stated explicitly.
