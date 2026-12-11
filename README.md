@@ -6,7 +6,7 @@ Ph.D. candidate in Materials Science and Engineering at the **University of Pitt
 
 ## Research & engineering areas
 
-These are broad areas of work rather than fixed project boundaries. New devices, materials, platforms, and measurement methods can be added as the research develops.
+These are broad areas of work including photonic devices, materials, platforms, and measurement methods. The research results can be updated as the research develops.
 
 - **Photonic devices & integrated circuits:** waveguides, interferometers, resonators, optical interfaces, and future PIC architectures
 - **Fabrication, integration & metrology:** process development, pattern transfer, thin films, device inspection, and packaging-related work
